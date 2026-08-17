@@ -23,8 +23,8 @@ what was actually tested manually first, then automated.
 
 ## Running it
 
-\`\`\`bash
+```bash
 npm install
 npx playwright test
-\`\`\`
+```
 
