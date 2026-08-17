@@ -2,7 +2,7 @@
 
 A small, self-directed Playwright test suite built against the public intake flow at
 [start.honehealth.com](https://start.honehealth.com/hermes/landing), created as a hands-on exploration
-of Hone Health's product ahead of applying for the Quality Engineer II role.
+of Hone Health's product 
 
 ## What this covers
 
@@ -28,9 +28,3 @@ npm install
 npx playwright test
 \`\`\`
 
-## Notes
-
-- All test data (name, email) is fictional/synthetic by design, in line with treating any healthcare
-  product's data with the same care as real patient data would require — even on a public, pre-login
-  flow.
-- This only covers the public, unauthenticated portion of the funnel — nothing behind login was tested.
